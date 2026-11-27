@@ -1,0 +1,19 @@
+# HOW TO EDIT THIS FILE:
+# The "handy ruler" below makes it easier to edit a package description.
+# Line up the first '|' above the ':' following the base package name, and
+# the '|' on the right side marks the last column you can put a character in.
+# You must make exactly 11 lines for the formatting to be correct.  It's also
+# customary to leave one space after the ':' except on otherwise blank lines.
+
+       |-----handy-ruler------------------------------------------------------|
+wings3d: wings3d (3D subdivision modeler)
+wings3d:
+wings3d: Wings 3D is an advanced subdivision modeler that is both powerful
+wings3d: and easy to use. It offers context-sensitive right-click menus,
+wings3d: standard mesh tools such as extrude, bevel, bridge and cut, plus
+wings3d: advanced tools including sweep, plane cut, bend, magnets, virtual
+wings3d: mirror, tweak/sculpt modes and UV mapping (AutoUV).
+wings3d:
+wings3d: This package bundles the cl OpenCL binding and libigl.
+wings3d:
+wings3d: Homepage: https://www.wings3d.com/
