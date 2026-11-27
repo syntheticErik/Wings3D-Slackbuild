@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Terminal=false
+Exec=wings3d
+Name=Wings 3D
+GenericName=A 3D Subdivision Modeler
+Comment=A 3D modeler that is both powerful and easy to use
+Icon=wings3d
+Categories=Graphics;3DGraphics;
+StartupWMClass=Erlang

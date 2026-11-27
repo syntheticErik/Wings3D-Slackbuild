@@ -1,0 +1,11 @@
+--- a/c_src/libigl.cpp
++++ b/c_src/libigl.cpp
+@@ -30,7 +30,7 @@
+ 
+ #define eigen_assert(x) \
+  do { \
+-   if(!Eigen::internal::copy_bool(x))                          \
++   if(!static_cast<bool>(x))                                  \
+      throw nif_error(#x, __FUNCTION__, __FILE__, __LINE__);    \
+  } while(false)
+ 
