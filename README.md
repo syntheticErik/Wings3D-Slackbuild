@@ -61,6 +61,12 @@ SlackBuild provides them up front instead:
 
 Launch with `wings3d`, or from the Graphics menu.
 
+The launcher sets `GDK_BACKEND=x11`, so on a Wayland session Wings runs
+through XWayland. Wings moves the pointer back to the center of the
+window during camera and tool drags, and native Wayland doesn't allow
+that, so camera rotation and drags run away in one direction. Under an
+X11 session the setting has no effect.
+
 OpenCL is optional. On Intel graphics with Mesa's Rusticl, enable it
 with:
 

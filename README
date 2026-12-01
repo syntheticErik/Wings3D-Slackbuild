@@ -11,4 +11,6 @@ the versions wings' Makefile would otherwise fetch with git at build
 time. Slackware's own eigen is used in place of the 3.3.7 copy upstream
 fetches, with small patches to wings and libigl for eigen 5.
 
-Launch with "wings3d".
+Launch with "wings3d". The launcher sets GDK_BACKEND=x11 so that on
+Wayland sessions Wings runs through XWayland; its camera and drag
+controls need pointer warping, which native Wayland doesn't allow.
